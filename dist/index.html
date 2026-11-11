@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Evaluation Funding Network</title>
+<meta name="description" content="Explore the funders, recipients, and evidence behind the FY2024–FY2026 AI evaluation funding audit.">
+<link rel="stylesheet" href="style.css"><script defer src="data.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<main>
+<header><div class="kicker"><span class="signal"></span> FUNDING ATLAS <span class="divider">/</span> RESEARCH EDITION</div><div class="hero"><div><h1>Who funds AI evaluation?</h1><p>Follow the connections from funders to labs, universities, startups, and open-source projects.</p></div><div class="period">FY2024–FY2026<small>OCT 2023 — SEP 2026</small></div></div></header>
+<section class="metrics" aria-label="Audited funding measures">
+<button class="metric nsf" data-channel="NSF"><small>01 / NSF RESEARCH</small><strong>$80.9m</strong><span>Whole-award obligations · $39.2m central to evaluation</span></button>
+<button class="metric venture" data-channel="Venture"><small>02 / STARTUP CAPITAL</small><strong>$906.4m <em>+ €1m</em></strong><span>30 company rounds · $170m at LangChain and Vellum</span></button>
+<button class="metric philanthropy" data-channel="Philanthropy"><small>03 / PHILANTHROPY</small><strong>73 records</strong><span>Awards, commitments and support · no summed total</span></button>
+</section>
+<section class="explorer" aria-label="Funding explorer">
+<div class="section-head"><div><div class="kicker">01 / EXPLORE THE RELATIONSHIPS</div><h2 id="view-title">Funding network</h2></div><div class="view"><button id="network-tab" aria-pressed="true">Network</button><button id="ledger-tab" aria-pressed="false">Records</button><button id="time-tab" aria-pressed="false">Over time</button></div></div>
+<div class="controls">
+<label class="search">Find a funder, recipient or project<input id="query" type="search" placeholder="Try METR, Arena, or Inspect"></label>
+<label>Funding channel<select id="channel"><option value="">All channels</option><option>NSF</option><option>Venture</option><option>Philanthropy</option><option value="Other">Other / infrastructure</option><option value="Support">Additional support</option></select></label>
+<label id="support-filter" hidden>Support type<select id="support-type"><option value="">All support types</option></select></label>
+<label>Fiscal year<select id="year"><option value="">All records</option><option value="2024">FY2024</option><option value="2025">FY2025</option><option value="2026">FY2026</option><option value="?">Unresolved / not assigned</option><option value="2023">FY2023 context</option><option value="2027">FY2027 context</option></select></label>
+<label class="check"><input type="checkbox" id="group" checked> Group by university</label>
+<label class="check"><input type="checkbox" id="context"> Include excluded and context records</label>
+</div>
+<div class="quick"><button id="schmidt">Explore Schmidt Sciences</button> <button id="support">Explore additional support</button></div>
+<div class="key"><span class="nsf">NSF</span><span class="venture">Venture</span><span class="philanthropy">Philanthropy</span><span class="other">Other / infrastructure</span><span class="support">Additional support</span><span class="dash">Dashed lines indicate context or in-kind support</span></div>
+<div class="workspace">
+<div class="chart">
+<div class="chart-head"><span id="result" aria-live="polite"></span><button id="expand">Show all connections</button></div>
+<div id="graph-panel"><div class="columns"><span>FUNDERS &amp; SUPPORTERS</span><span>RECIPIENTS &amp; PROJECTS</span></div><div id="graph" tabindex="0" aria-label="Scrollable funding network"></div></div>
+<div id="ledger" hidden></div>
+<div id="timeline" hidden aria-label="Funding trends by fiscal year"></div>
+</div>
+<aside id="detail" aria-label="Record details" aria-live="polite"></aside>
+</div>
+</section>
+<details class="method" id="schmidt-cohorts"><summary>Schmidt Sciences cohort totals and sources</summary>
+<p><strong>AI Safety Science:</strong> Schmidt Sciences reported <a href="https://www.schmidtsciences.org/schmidt-sciences-joins-global-research-effort-to-safeguard-ai/">more than $10m awarded across 27 projects</a> by July 2025. The Ohio State grant is part of that total.</p>
+<p><strong>AI at Work:</strong> Schmidt Sciences <a href="https://www.schmidtsciences.org/schmidt-sciences-awards-over-3-million-to-study-ais-impact-on-jobs/">announced more than $3m across 19 studies</a> in January 2026, with up to $200,000 per study. The ceiling is not a verified individual award.</p>
+<p>These cohort totals are shown separately from individual projects. The map uses reported research affiliations for grouping; they do not establish the legal payee. Projects with multiple affiliations appear once.</p></details>
+<details class="method"><summary>How to read this map</summary><p>Each line connects a named funder or supporter to a recipient. A round may appear on several links when more than one investor is identified; the amount is the whole round, and its records are counted only once. Line width does not encode money. Investor coverage is partial.</p><p>NSF uses reported annual obligations on selected awards; the fiscal-year filter uses the obligation year. Other records use the audited event year, when known. Venture amounts describe whole-company financing. Philanthropic records include overlapping and conditional amounts, such as Canary’s overall commitment and its METR allocation. They are never summed. Missing amounts are unknown, not zero.</p><p>The initial view samples recipients from each channel. Expand the graph or use Records for all matching entries. The context filter adds rejected candidates, adjacent support, unresolved claims, and infrastructure such as Harbor and Inspect. USD and EUR stay separate.</p></details>
+<details class="method"><summary>How additional support is recorded</summary><p>The additional support channel shows public awards, commitments, expected contracts, in-kind support, and other disclosures with their sources. These records sit outside the audited dollar totals. Existing-round co-investor links point to the original rounds and carry no separate amounts. The METR commitment is shown once, with disclosed backers listed separately from the aggregate amount.</p></details>
+<footer>AI EVALUATION FUNDING ATLAS <span id="footer-summary">Public-source audit · local edition</span></footer>
+</main>
+</body></html>

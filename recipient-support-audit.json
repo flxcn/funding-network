@@ -1,0 +1,1162 @@
+{
+  "as_of": "2026-11-11",
+  "scope": "Public-source screening of the atlas default roster, with targeted follow-up on identified sources and Artificial Analysis as a context company.",
+  "method": "Searched by project for the 46 Schmidt records and by recipient label for the remaining 112 distinct labels, using a representative project title where useful. This was a screening pass. A label can represent a group, and a university label can cover several awards. The findings below are selected source-backed leads. Coverage entries with no finding in this file have no recorded finding from this pass.",
+  "coverage": {
+    "default_records": 224,
+    "schmidt_projects": [
+      {
+        "atlas_id": 340,
+        "recipient": "Huan Sun, Yu Su & Zhiqiang Lin",
+        "project": "Testing computer-use agents in adversarial web environments",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 341,
+        "recipient": "Sanjeev Arora",
+        "project": "Compositional generalization tests for AI safety",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 342,
+        "recipient": "Florian Tramèr",
+        "project": "Formal defenses against prompt injection",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 343,
+        "recipient": "Zhijing Jin & Mrinmaya Sachan",
+        "project": "Using interpretability to detect benchmark contamination",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 344,
+        "recipient": "Evan Miyazono & Alexandre Rademaker",
+        "project": "Formal verification of software",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 345,
+        "recipient": "Ziang Xiao",
+        "project": "BenchCraft: measurement theory for benchmark design",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 346,
+        "recipient": "Diyi Yang",
+        "project": "Privacy risks in multi-agent systems",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 347,
+        "recipient": "Mykel Kochenderfer",
+        "project": "Adaptive stress testing and failure classification",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 348,
+        "recipient": "Daniel Kang",
+        "project": "Agent and cybersecurity benchmarks",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 349,
+        "recipient": "Aditi Raghunathan",
+        "project": "Dynamic games for multi-agent safety",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 350,
+        "recipient": "Yarin Gal",
+        "project": "Tracking harmful capabilities across model generations",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 351,
+        "recipient": "Anna Leshinskaya",
+        "project": "Cognitive alignment and moral decisions",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 352,
+        "recipient": "Bo Li",
+        "project": "Multi-agent environments for testing and evaluation",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 353,
+        "recipient": "Shlomo Zilberstein",
+        "project": "Dynamic trust in multi-agent systems",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 354,
+        "recipient": "Zico Kolter",
+        "project": "Why adversarial attacks transfer across models",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 355,
+        "recipient": "Karthik Narasimhan",
+        "project": "Robustness and control of software engineering agents",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 356,
+        "recipient": "David Krueger",
+        "project": "How generalization can confound contamination tests",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 357,
+        "recipient": "Dawn Song",
+        "project": "Safety in evolving multi-agent systems",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 358,
+        "recipient": "Nicolas Flammarion",
+        "project": "Robust model-based scoring of agent alignment",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 359,
+        "recipient": "Maarten Sap",
+        "project": "OpenAgentSafety: harms in agent interactions",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 360,
+        "recipient": "Adam Gleave",
+        "project": "Eliciting and testing deception and misinformation",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 361,
+        "recipient": "Sharon Li",
+        "project": "Conformal safety assurance for language models",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 362,
+        "recipient": "Yoshua Bengio",
+        "project": "Guardrails for frontier models and Scientist AI",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 363,
+        "recipient": "Arvind Narayanan",
+        "project": "Improving reliability of AI agents",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 364,
+        "recipient": "Tatsunori Hashimoto",
+        "project": "Meta-analysis of language model capabilities",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 365,
+        "recipient": "Sanmi Koyejo",
+        "project": "Scaling laws for interventions and model safety",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 366,
+        "recipient": "Long-term safety behavior of agents",
+        "project": "Long-term safety behavior of agents",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 367,
+        "recipient": "Youn Baek",
+        "project": "AI and the concentration of knowledge workers",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 368,
+        "recipient": "Johanna Barop",
+        "project": "Worker participation in decisions about AI adoption",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 369,
+        "recipient": "Daniel Björkegren",
+        "project": "AI training for health workers in underserved areas",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 370,
+        "recipient": "Silvia Castro",
+        "project": "Generative AI in East African banks",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 371,
+        "recipient": "Richard Freund",
+        "project": "AI-assisted recruiting for Kenyan small businesses",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 372,
+        "recipient": "Paul Gertler",
+        "project": "AI and public procurement in Chile",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 373,
+        "recipient": "Luca Henkel",
+        "project": "How personalization affects worker adoption of AI",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 374,
+        "recipient": "Mitchell Hoffman",
+        "project": "AI, disability and earnings among delivery workers",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 375,
+        "recipient": "Ben Hyman",
+        "project": "Helping workers retrain for AI through existing programs",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 376,
+        "recipient": "Brian Jabarian",
+        "project": "How AI changes work and decisions in business processes",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 377,
+        "recipient": "Hyunjin Kim",
+        "project": "AI adoption by Southeast Asian small businesses",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 378,
+        "recipient": "Tim Köhler",
+        "project": "AI career guidance for unemployed youth in South Africa",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 379,
+        "recipient": "Johanna Barop & Joseph Levine",
+        "project": "Access to AI by text message in Sierra Leone",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 380,
+        "recipient": "Benjamin Manning",
+        "project": "AI agents and job matching on Upwork",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 381,
+        "recipient": "Kristina McElheran",
+        "project": "AI adoption, wages and career trajectories in the US",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 382,
+        "recipient": "Jiarui (Jerry) Qian",
+        "project": "How AI automation changes scientists’ work",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 383,
+        "recipient": "Simon Quach",
+        "project": "How rideshare drivers respond to autonomous taxis",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 384,
+        "recipient": "Jorge Tamayo",
+        "project": "Industrial copilots, productivity and worker autonomy",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 385,
+        "recipient": "Nety Wu",
+        "project": "AI and experimentation in consumer goods R&D",
+        "channel": "Philanthropy"
+      }
+    ],
+    "other_recipient_labels": [
+      {
+        "atlas_id": 4,
+        "recipient": "Stanford University",
+        "project": "2330652 MFB: Evaluating and Advancing Cryo-EM for RNA Conformational Ensembles",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 258,
+        "recipient": "University of Minnesota-Twin Cities",
+        "project": "2608818 Collaborative Research: Elements: Data-Agent: Agentic AI for Autonomous Data Quality Evaluation, Curation and Task-Aware Dataset Design for Vision-Based Industrial Inspection",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 9,
+        "recipient": "Adler Planetarium",
+        "project": "2334034 Collaborative Research: HCC: Small: Optimizing the Human-Machine System for Citizen Science",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 277,
+        "recipient": "University of Florida",
+        "project": "2617585 Understanding the Role of Metacognitive Sensitivity in Human-AI Joint Decision-Making",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 12,
+        "recipient": "Mississippi State University",
+        "project": "2337871 CAREER: Leveraging Virtual Reality (VR) and Artificial Intelligence (AI) to Maximize Skill Transfer in Human-Robot Interaction and Collaboration (HRI/C) for Advanced Construction",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 14,
+        "recipient": "Clemson University",
+        "project": "2339389 CAREER: Bridging the Gap in Point Cloud Analysis: Task-Oriented Visualization for Enhanced Human-AI Collaboration",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 227,
+        "recipient": "Stevens Institute of Technology",
+        "project": "2543591 CAREER: Modeling Trust Dynamics and System Adaptation for Human-AI Collaboration in Engineering Design",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 17,
+        "recipient": "University of Maryland, College Park",
+        "project": "2340006 CAREER: Information-Theoretic Measures for Fairness and Explainability in High-Stakes Applications",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 294,
+        "recipient": "Purdue University",
+        "project": "2624052 Collaborative Research: Disciplinary Improvements: Agentic FAIR: Context, Skills, and Benchmarks for Trustworthy, Reproducible Materials Research",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 255,
+        "recipient": "New York University",
+        "project": "2605291 Collaborative Research: RI: Small: Evaluation Concepts for Assessing and Improving Large Language Models",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 22,
+        "recipient": "University of Pennsylvania",
+        "project": "2342438 Exploring Theory and Design Principles (ETD): Auditing Machine Learning Applications for Algorithmic Justice with Computer Science High School Students and Teachers",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 186,
+        "recipient": "Harvard University",
+        "project": "2524724 NSF-NSERC: HCC: Small: Interaction Techniques for Establishing and Managing Long-Term Human-AI Collaborations in Game Design and Document Writing",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 129,
+        "recipient": "College of William and Mary",
+        "project": "2451436 CRII: III: Dynamic Prompting and Pruning for Measuring and Controlling Memorization in Text-Attributed Graphs",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 31,
+        "recipient": "Rochester Institute of Tech",
+        "project": "2346959 III: Small: Revisiting Experimental Evaluation Protocols for Link Prediction in Knowledge Graphs",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 86,
+        "recipient": "George Mason University",
+        "project": "2430673 EAGER: TaskDCL: Adapting Mixed Reality Training Programs to Real-World Scenes to enhance Human-AI Teaming in Emergency Responses",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 84,
+        "recipient": "Syracuse University",
+        "project": "2401591 HCC: Small: Mind Perception in AI Companionship: Testing the Assumptions of Social Theories",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 38,
+        "recipient": "Skidmore College",
+        "project": "2403251 Collaborative Research: HCC: Medium: Empowering Online Freelancers using Value-Sensitive Design to Amplify Human-AI Interaction",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 197,
+        "recipient": "Northeastern University",
+        "project": "2530896 CICI: IPAAI: REPAIRT: Securing xApps in Open RANs with Reliable and Principled AI Red-Teaming",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 40,
+        "recipient": "University of California-Berkeley",
+        "project": "2403305 Collaborative Research: RI: Medium: Understanding, Visualizing, and Attributing Multimodal Generative Models",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 306,
+        "recipient": "Virginia Polytechnic Institute and State University",
+        "project": "2629707 EAGER: Feyenman: Developing and Evaluating Computational Transparency Approaches for Understanding AI Systems",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 45,
+        "recipient": "University of Toledo Health Science Campus",
+        "project": "2406440 Collaborative Research: SCH: CLINICAL ADAPTIVE PERFORMANCE ENHANCEMENT THROUGH HUMAN-AI TEAMING (CAPE-HAT)",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 239,
+        "recipient": "University of Wisconsin-Madison",
+        "project": "2551198 RI: Scaling Offline Evaluation of AI Agents through Abstraction",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 279,
+        "recipient": "Regents of the University of Michigan - Ann Arbor",
+        "project": "2619239 Collaborative Research: Augmenting Self-Regulated Learning Through Human-AI Co-Regulation",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 60,
+        "recipient": "The University of Central Florida Board of Trustees",
+        "project": "2421299 Collaborative Research: HSI Implementation and Evaluation Project: Infusing Intentionality for Success by Transforming STEM Gateway Courses at Two HSIs Utilizing AI and Big Data",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 61,
+        "recipient": "Valencia Community College",
+        "project": "2421300 Collaborative Research: HSI Implementation and Evaluation Project: Infusing Intentionality for Success by Transforming STEM Gateway Courses at Two HSIs Utilizing AI and Big Data",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 237,
+        "recipient": "University of California-San Diego",
+        "project": "2550249 POSE: Phase II: LMGame: An Integrated Open-Source Ecosystem for Benchmarking and Training Generative AI using Digital Games",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 244,
+        "recipient": "Clarkson University",
+        "project": "2553184 ERI: Passenger-Centered Design Evaluation for Advanced Air Mobility",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 176,
+        "recipient": "University of Texas at Austin",
+        "project": "2521631 A Statistics-Based Geographic Bias Quantification and Debiasing Framework for GeoAI and Foundation Models",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 180,
+        "recipient": "Cornell University",
+        "project": "2523500 Collaborative Research: HNDS-I: Infrastructure to Study Human-AI Hybrid Interactions with Behavioral Experiments",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 241,
+        "recipient": "Arizona State University",
+        "project": "2551659 Collaborative Research: CPS-FR: Closed-Loop Digital Twins for Adaptive Human-AI Collaboration in Cyber-Physical Systems",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 257,
+        "recipient": "Northwestern University at Chicago",
+        "project": "2606468 StarEmbed: Building a Foundational Data Infrastructure for Model Evaluation and Development in Time-Domain Astrophysics",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 94,
+        "recipient": "Rutgers University New Brunswick",
+        "project": "2437949 Collaborative Research: Chemical Speciation of Metals in Cyanobacteria: Testing Artificial Intelligence Predictions with X-ray Absorption Spectroscopy",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 95,
+        "recipient": "Illinois Institute of Technology",
+        "project": "2437950 Collaborative Research: Chemical Speciation of Metals in Cyanobacteria: Testing Artificial Intelligence Predictions with X-ray Absorption Spectroscopy",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 98,
+        "recipient": "Michigan State University",
+        "project": "2440090 CAREER: Calibrating User Trust in GenAI Chatbots: Investigating the Effects of Competing Cues and Interactivity Strategies to Mitigate Unfounded Cognitive Heuristics",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 296,
+        "recipient": "University of Chicago",
+        "project": "2624054 Collaborative Research: Disciplinary Improvements: Agentic FAIR: Context, Skills, and Benchmarks for Trustworthy, Reproducible Materials Research",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 110,
+        "recipient": "University of Virginia Main Campus",
+        "project": "2443076 CAREER: Computational Modeling of Human-Robot Physical and Social Interactions through Shared Representations and Theory of Mind Reasoning",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 105,
+        "recipient": "Wake Forest University",
+        "project": "2442581 CAREER: Safety-Centered Multi-Agent Reinforcement Learning: Algorithms, Testing Tools, and Benchmarks",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 124,
+        "recipient": "Pennsylvania State Univ University Park",
+        "project": "2450546 CIRC: Planning-C: Accelerating LLM Safety Research with Self-Evolving Evaluation Infrastructure",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 147,
+        "recipient": "University of California-Irvine",
+        "project": "2505006 HCC: RI: Medium: Improving Human-AI Decision-Making Partnerships Through Shared Understanding",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 125,
+        "recipient": "University of Houston",
+        "project": "2450671 CAREER: Exploring and Exploiting Data-Centric Modeling for Fairness in Machine Learning",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 127,
+        "recipient": "Loyola Marymount University",
+        "project": "2451267 CRII: CSR: RUI: Novel Approaches for Task Graph Scheduling Algorithm Design, Evaluation, and Comparison",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 128,
+        "recipient": "Colorado College",
+        "project": "2451409 CRII: HCC: RUI: Collaborative Customized Daily Activity Prompting for People with Intellectual and Developmental Disabilities",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 130,
+        "recipient": "Seattle University",
+        "project": "2451509 CRII: HCC: RUI: Exploring the Dynamics and Quality of Interactions with AI Companion Applications",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 131,
+        "recipient": "Missouri University of Science and Technology",
+        "project": "2452330 CRII: CIF: Information Theoretic Measures for Fairness-aware Supervised Learning",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 134,
+        "recipient": "University of Massachusetts Amherst",
+        "project": "2452819 PDaSP Track 3: Testbed for Enhancing Privacy and Robustness of Federated Learning Systems",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 136,
+        "recipient": "Washington University",
+        "project": "2452834 PDaSP Track 2: Explainable Auditing of ML Models for Privacy Violations",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 137,
+        "recipient": "Vanderbilt University Medical Center",
+        "project": "2452835 PDaSP Track 2: Explainable Auditing of ML Models for Privacy Violations",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 300,
+        "recipient": "University of Washington",
+        "project": "2625055 Collaborative Research: Human-Inspired Cyber-Physical Security in Human-Robot Interactions",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 148,
+        "recipient": "PANGEA LLC",
+        "project": "2505703 SBIR Phase I: Cloud-Based Platform for Comprehensive AI Robustness Assessment with Dual Optimization for Accuracy and Robustness",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 151,
+        "recipient": "Emory University",
+        "project": "2506643 CAREER: Towards Fairness in the Real World under Generalization, Privacy and Robustness Challenges",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 204,
+        "recipient": "Indiana University",
+        "project": "2532654 EAGER: FDASS: Designing Accountable Mental Health Large Language Model Therapy Software",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 173,
+        "recipient": "Texas A&M University",
+        "project": "2519053 Collaborative Research: Empowering STEM Education by Creating Benchmarking Models for Generative Artificial Intelligence Learning Assistants",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 287,
+        "recipient": "University of Arizona",
+        "project": "2623038 GOALI: A Community-Driven Benchmarking Framework for Trustworthy Generative AI in Architecture, Engineering and Construction",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 181,
+        "recipient": "Princeton University",
+        "project": "2523501 Collaborative Research: HNDS-I: Infrastructure to Study Human-AI Hybrid Interactions with Behavioral Experiments",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 299,
+        "recipient": "Iowa State University",
+        "project": "2625054 Collaborative Research: Human-Inspired Cyber-Physical Security in Human-Robot Interactions",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 190,
+        "recipient": "SAFERDRIVE AI LLC",
+        "project": "2527960 SBIR FastTrack:  Generative AI-Driven Simulation to Address the Long-Tail Problem in Autonomous Vehicle Safety Validation",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 195,
+        "recipient": "University of Illinois at Urbana-Champaign",
+        "project": "2530738 CICI:RSSD: Live Evaluations of Real-World Security Data Lake from National Cyberinfrastructure",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 301,
+        "recipient": "Georgia Tech Research Corporation",
+        "project": "2625831 Differentiable Reachability for Scalable Verification and Safe Training of Neural Network Controllers",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 210,
+        "recipient": "Wright State University",
+        "project": "2537030 FMRG: Cyber: Custom Product Manufacture at Metal Recycling Plants Using Artificial Intelligence, Extended Reality, and Human-Robot Collaboration",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 215,
+        "recipient": "University of Delaware",
+        "project": "2433450 NSF AI Institute for Human-AI Cooperation",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 222,
+        "recipient": "University of Puerto Rico Mayaguez",
+        "project": "2539336 CAREER: A Computational Framework for Integrating Trust, Shared Awareness, and Joint Action in Human-AI Driving Teams",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 224,
+        "recipient": "Yale University",
+        "project": "2541654 CAREER: Advancing LLMs for AI-Assisted Science: Evaluation, Adaptation, and Reliability",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 225,
+        "recipient": "Drexel University",
+        "project": "2542768 CAREER: Investigating, Designing, Developing, and Evaluating Solutions to Prevent Adolescent Overattachment to Conversational AI Companions",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 229,
+        "recipient": "University of Southern California",
+        "project": "2543986 CAREER: Rethinking Human-AI Interaction to Strengthen Human Critical and Creative Thinking",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 230,
+        "recipient": "University of Nebraska at Omaha",
+        "project": "2544010 CAREER: Nutrition Chatbots: Advancing Nutritional Health and Dietary Counseling Through Human-AI Collaboration",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 281,
+        "recipient": "Carnegie Mellon University",
+        "project": "2619510 Collaborative Research: HCC: Designing Civic AI to Connect Residents, Communities, and Local Governments",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 233,
+        "recipient": "University of Nevada Las Vegas",
+        "project": "2548041 REU Site: Hands-On Research in Federated Learning Security through Red Team vs. Blue Team Exercises",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 234,
+        "recipient": "Old Dominion University Research Foundation",
+        "project": "2548125 REU Site: Human-AI Interaction and Evaluation in Web and Information Systems",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 240,
+        "recipient": "Auburn University",
+        "project": "2551658 Collaborative Research: CPS-FR: Closed-Loop Digital Twins for Adaptive Human-AI Collaboration in Cyber-Physical Systems",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 245,
+        "recipient": "Washington State University",
+        "project": "2600310 Collaborative Argumentation with AI Agents: Understanding Human-AI Interactions",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 259,
+        "recipient": "Rensselaer Polytechnic Institute",
+        "project": "2608819 Collaborative Research: Elements: Data-Agent: Agentic AI for Autonomous Data Quality Evaluation, Curation and Task-Aware Dataset Design for Vision-Based Industrial Inspection",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 266,
+        "recipient": "Boise State University",
+        "project": "2612097 POSE: Phase I: Establishing the Retico Spoken Dialogue Open-Source Ecosystem for Social Robots",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 269,
+        "recipient": "Columbia University",
+        "project": "2615689 HCC: Human-AI Teaming for Health Coaching",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 295,
+        "recipient": "Duke University",
+        "project": "2624053 Collaborative Research: Disciplinary Improvements: Agentic FAIR: Context, Skills, and Benchmarks for Trustworthy, Reproducible Materials Research",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 274,
+        "recipient": "West Virginia University Research Corporation",
+        "project": "2616498 Collaborative Research: RI: Conditioning Uncertainty on Epistemic Context in Human-AI Communication",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 298,
+        "recipient": "University of South Alabama",
+        "project": "2624607 EPSCoR Research Fellows: NSF: Developing a Practical Physics-Informed AI Benchmark for Estuarine Physical-Biogeochemical Prediction and Data Assimilation",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 280,
+        "recipient": "University of California-Santa Barbara",
+        "project": "2619240 Collaborative Research: Augmenting Self-Regulated Learning Through Human-AI Co-Regulation",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 292,
+        "recipient": "Johns Hopkins University",
+        "project": "2624050 Collaborative Research: Disciplinary Improvements: Agentic FAIR: Context, Skills, and Benchmarks for Trustworthy, Reproducible Materials Research",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 293,
+        "recipient": "SUNY at Buffalo",
+        "project": "2624051 Collaborative Research: Disciplinary Improvements: Agentic FAIR: Context, Skills, and Benchmarks for Trustworthy, Reproducible Materials Research",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 302,
+        "recipient": "Kean University",
+        "project": "2627827 NSF FF: Planning: Critiquing and Learning to Evaluate AI Financial Reasoning",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 303,
+        "recipient": "Lehigh University",
+        "project": "2628497 EAGER: Causal Auditing of LLM Recommender Systems for Trustworthy Decision Support",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 304,
+        "recipient": "National Academy of Sciences",
+        "project": "2629264 Evaluation, Discovery, and Trust in the Age of AI-Generated Content",
+        "channel": "NSF"
+      },
+      {
+        "atlas_id": 316,
+        "recipient": "Canary: METR and RAND Dangerous-capability evaluation development and deployment",
+        "project": "Separate commitment amount",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 317,
+        "recipient": "METR within Canary Evaluation methods for autonomous capabilities",
+        "project": "Nested allocation",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 318,
+        "recipient": "Independent research grantees Frontier capability evaluation and safety research",
+        "project": "Mixed pooled amount",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 319,
+        "recipient": "Multi-agent safety research applicants System-level evaluation, monitoring and control",
+        "project": "Mixed pooled amount",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 325,
+        "recipient": "Stanford STAIR Evaluation and AI Governance project",
+        "project": "Year only",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 326,
+        "recipient": "Stanford STAIR AI Measurement Convening",
+        "project": "Year only",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 328,
+        "recipient": "Humane Intelligence Public AI auditing, red teaming and shared evaluation resources",
+        "project": "Unquantified",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 331,
+        "recipient": "Arcadia Impact / ASET Inspect Evals Maintain open-source evaluation repository",
+        "project": "Receipt dates unresolved",
+        "channel": "Philanthropy"
+      },
+      {
+        "atlas_id": 387,
+        "recipient": "Arena",
+        "project": "Series A",
+        "channel": "Venture"
+      },
+      {
+        "atlas_id": 396,
+        "recipient": "Braintrust",
+        "project": "Seed",
+        "channel": "Venture"
+      },
+      {
+        "atlas_id": 440,
+        "recipient": "Patronus AI",
+        "project": "Swiss Cyber Startup Challenge PoC selection",
+        "channel": "Other"
+      },
+      {
+        "atlas_id": 392,
+        "recipient": "Galileo",
+        "project": "Series B",
+        "channel": "Venture"
+      },
+      {
+        "atlas_id": 393,
+        "recipient": "Arize AI",
+        "project": "Series C",
+        "channel": "Venture"
+      },
+      {
+        "atlas_id": 394,
+        "recipient": "Confident AI",
+        "project": "Seed / SAFEs",
+        "channel": "Venture"
+      },
+      {
+        "atlas_id": 395,
+        "recipient": "Hamming AI",
+        "project": "Seed",
+        "channel": "Venture"
+      },
+      {
+        "atlas_id": 398,
+        "recipient": "LangChain",
+        "project": "Series B",
+        "channel": "Venture"
+      },
+      {
+        "atlas_id": 400,
+        "recipient": "Distributional",
+        "project": "Series A",
+        "channel": "Venture"
+      },
+      {
+        "atlas_id": 401,
+        "recipient": "HoneyHive",
+        "project": "Seed",
+        "channel": "Venture"
+      },
+      {
+        "atlas_id": 403,
+        "recipient": "Vals AI",
+        "project": "Seed",
+        "channel": "Venture"
+      },
+      {
+        "atlas_id": 404,
+        "recipient": "RagaAI",
+        "project": "Seed",
+        "channel": "Venture"
+      },
+      {
+        "atlas_id": 405,
+        "recipient": "Freeplay",
+        "project": "Seed",
+        "channel": "Venture"
+      },
+      {
+        "atlas_id": 406,
+        "recipient": "Maxim AI",
+        "project": "Seed",
+        "channel": "Venture"
+      },
+      {
+        "atlas_id": 407,
+        "recipient": "Athina AI",
+        "project": "Seed",
+        "channel": "Venture"
+      },
+      {
+        "atlas_id": 409,
+        "recipient": "Alinia AI",
+        "project": "Seed",
+        "channel": "Venture"
+      },
+      {
+        "atlas_id": 410,
+        "recipient": "Log10",
+        "project": "Seed",
+        "channel": "Venture"
+      },
+      {
+        "atlas_id": 411,
+        "recipient": "Gray Swan",
+        "project": "Series A",
+        "channel": "Venture"
+      },
+      {
+        "atlas_id": 413,
+        "recipient": "Promptfoo",
+        "project": "Series A",
+        "channel": "Venture"
+      },
+      {
+        "atlas_id": 414,
+        "recipient": "Vellum",
+        "project": "Series A",
+        "channel": "Venture"
+      },
+      {
+        "atlas_id": 415,
+        "recipient": "LangWatch",
+        "project": "Pre-seed",
+        "channel": "Venture"
+      },
+      {
+        "atlas_id": 439,
+        "recipient": "Giskard",
+        "project": "Bpifrance collaborative LLM research",
+        "channel": "Other"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "recipient": "Arize AI",
+      "sources": [
+        "US Air Force"
+      ],
+      "type": "Phase II SBIR award",
+      "amount": 1196635,
+      "currency": "USD",
+      "interpretation": "Award start July 22, 2025 (FY2025). Contract FA8649-25-P-0276 covers evaluation and development tooling for AFRL. Separate from venture funding. Evaluation-only share undisclosed.",
+      "evidence": [
+        "https://www.sbir.gov/awards/216790"
+      ]
+    },
+    {
+      "recipient": "METR",
+      "sources": [],
+      "type": "Aggregate funding commitments",
+      "amount": 71000000,
+      "currency": "USD",
+      "interpretation": "Approximate total announced August 14, 2026, for the preceding six months. Broad evaluation, risk, and incident work. Donor allocation, payment timing, and overlap with atlas grants unresolved.",
+      "evidence": [
+        "https://metr.org/blog/2026-08-14-funding-update/"
+      ]
+    },
+    {
+      "recipient": "METR",
+      "sources": [
+        "Sijbrandij Foundation",
+        "Pew Charitable Trusts",
+        "Schmidt Sciences",
+        "Packard Foundation",
+        "LaCentra-Sumerlin Foundation",
+        "Astralis Foundation",
+        "Expa.org",
+        "UK AI Security Institute",
+        "Longview Philanthropy",
+        "Effektiv Spenden"
+      ],
+      "type": "Named organizational backers",
+      "amount": null,
+      "currency": null,
+      "interpretation": "Selected backers from METR’s public disclosures. Dollar allocations are undisclosed. See About for individual supporters and funding already represented in the atlas, including Audacious and SFF.",
+      "evidence": [
+        "https://metr.org/about",
+        "https://metr.org/blog/2026-08-14-funding-update/"
+      ]
+    },
+    {
+      "recipient": "METR",
+      "sources": [
+        "Frontier AI companies"
+      ],
+      "type": "In-kind model access",
+      "amount": null,
+      "currency": null,
+      "interpretation": "Free model tokens. METR reports no monetary funding from these companies or donations from or at the direction of their staff.",
+      "evidence": [
+        "https://metr.org/about"
+      ]
+    },
+    {
+      "recipient": "Humane Intelligence",
+      "sources": [
+        "Heising-Simons Foundation",
+        "Google.org",
+        "Zoom Social Impact"
+      ],
+      "type": "Grant and donation disclosures",
+      "amount": null,
+      "currency": null,
+      "interpretation": "Heising-Simons funds the expansion of bias bounties. Google.org supports bias bounties and an open-source red-teaming app. Zoom Social Impact contributed to an accessibility bias bounty. Amounts undisclosed.",
+      "evidence": [
+        "https://humane-intelligence.org/post/humane-intelligence-nonprofit-2025-end-of-year-wrap-up/",
+        "https://humane-intelligence.org/post/announcing-bias-bounties-at-scale/"
+      ]
+    },
+    {
+      "recipient": "Inspect Evals / Arcadia Impact ASET",
+      "sources": [
+        "UK AI Security Institute"
+      ],
+      "type": "Expected government contract",
+      "amount": 53000,
+      "currency": "GBP",
+      "interpretation": "Recipient’s September 2025 proposal reported an expected contract for September–November. Payment and fiscal-year allocation unverified. Separate from the Manifund grant. Vector Institute is a development collaborator.",
+      "evidence": [
+        "https://manifund.org/projects/inspect-evals?tab=similar",
+        "https://www.aisi.gov.uk/blog/inspect-evals"
+      ]
+    },
+    {
+      "recipient": "Giskard",
+      "sources": [
+        "European Innovation Council"
+      ],
+      "type": "EU grant contribution",
+      "amount": 2499999.99,
+      "currency": "EUR",
+      "interpretation": "Signed August 22, 2023, outside the award window, and ran into 2025. The company’s 2023 €3m headline combines EIC and Bpifrance support. The atlas’s 2024 collaboration is separately described. No allocation inferred from either headline.",
+      "evidence": [
+        "https://cordis.europa.eu/project/id/190198093",
+        "https://www.giskard.ai/knowledge/1-000-github-stars-3meu-and-new-llm-scan-feature",
+        "https://www.giskard.ai/about"
+      ]
+    },
+    {
+      "recipient": "University of California, Irvine / Anna Leshinskaya",
+      "sources": [
+        "John Templeton Foundation"
+      ],
+      "type": "Philanthropic grant",
+      "amount": 257797,
+      "currency": "USD",
+      "interpretation": "Grant 63609 has a 2025 start year. Both Templeton and Schmidt descriptions cover modeling human moral cognition to evaluate AI. Separate funder award. Project and expense overlap unverified.",
+      "evidence": [
+        "https://www.templeton.org/grant/moral-virtues-and-human-flourishing-in-the-age-of-ai",
+        "https://www.templeton.org/news/new-grants-h1-2025",
+        "https://www.schmidtsciences.org/grantee/anna-leshinskaya/"
+      ]
+    },
+    {
+      "recipient": "Schmidt Sciences AI Safety Science cohort",
+      "sources": [
+        "Center for AI Safety",
+        "OpenAI"
+      ],
+      "type": "In-kind compute and API access",
+      "amount": null,
+      "currency": null,
+      "interpretation": "Program-level offer. Value and project-level uptake undisclosed.",
+      "evidence": [
+        "https://www.schmidtsciences.org/new-10-million-ai-safety-science-program-launched-for-foundational-research/"
+      ]
+    },
+    {
+      "recipient": "University of Wisconsin–Madison / Sharon Li",
+      "sources": [
+        "Amazon",
+        "Air Force Office of Scientific Research",
+        "National Science Foundation",
+        "Office of Naval Research",
+        "Sloan Foundation"
+      ],
+      "type": "Paper acknowledgments",
+      "amount": null,
+      "currency": null,
+      "interpretation": "Amazon gift acknowledged for the LH-Deception study. Other support acknowledged by Li includes AFOSR FA9550-23-1-0184, NSF IIS-2237037 and IIS-2331669, ONR N00014-23-1-2643, and a Sloan Fellowship, alongside Schmidt and Open Phil. Allocation to the Schmidt project unverified.",
+      "evidence": [
+        "https://openreview.net/pdf/610458a8b4945d4ccdf6dbd1ee7dce73c5cc656b.pdf"
+      ]
+    },
+    {
+      "recipient": "Oxford / Johanna Barop and Joseph Levine",
+      "sources": [
+        "Oxford Internet Institute Shirley Scholarship",
+        "Foundation of German Business",
+        "Africell"
+      ],
+      "type": "Doctoral funding and implementation support",
+      "amount": null,
+      "currency": null,
+      "interpretation": "The first two sources support Barop’s PhD. Africell offers an SMS platform. Media Matters for Women identifies Internet Society Foundation support for a separate digital literacy program.",
+      "evidence": [
+        "https://mediamattersforwomen.org/blog/2026/02/05/artificial-intelligence-update-mmw-partnership-with-the-oxford-internet-institute/"
+      ]
+    },
+    {
+      "recipient": "Artificial Analysis",
+      "sources": [
+        "Adam D’Angelo",
+        "Clem Delangue",
+        "Guillermo Rauch",
+        "Shawn Wang",
+        "Charlie Songhurst"
+      ],
+      "type": "Additional named individual backers",
+      "amount": null,
+      "currency": null,
+      "interpretation": "Atlas context company. No dated rounds or dollar allocations disclosed for these backers.",
+      "evidence": [
+        "https://artificialanalysis.ai/about"
+      ]
+    },
+    {
+      "recipient": "Patronus AI",
+      "sources": [
+        "Lightspeed",
+        "Datadog",
+        "Factorial",
+        "Samsung",
+        "Gokul Rajaram"
+      ],
+      "type": "Co-investors in recorded rounds",
+      "amount": null,
+      "currency": null,
+      "interpretation": "Company identifies these investors across its Series A and/or B. Their checks sit within the previously reported round totals.",
+      "evidence": [
+        "https://www.patronus.ai/company"
+      ]
+    }
+  ]
+}
